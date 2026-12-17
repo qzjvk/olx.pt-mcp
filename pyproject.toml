@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "olx-pt-mcp"
+version = "0.1.0"
+description = "MCP server for OLX.pt — search listings and fetch/download listing images"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "mcp>=2.0",
+    "curl_cffi>=0.17",
+]
+
+[project.scripts]
+olx-pt-mcp = "olx_pt_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["olx_pt_mcp"]

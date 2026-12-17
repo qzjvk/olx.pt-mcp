@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "olx": {
+        "type": "local",
+        "command": [
+          "/home/gs/Apps/olx.pt-mcp/.venv/bin/python",
+          "-m",
+          "olx_pt_mcp"
+        ],
+        "cwd": "/home/gs/Apps/olx.pt-mcp"
+      }
+    }
+  }
+}
